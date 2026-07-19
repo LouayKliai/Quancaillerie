@@ -1,0 +1,16 @@
+Samples/
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+session.txt
+ai-context-quincaillerie.md
+dashboard-quincaillerie-planning.md
